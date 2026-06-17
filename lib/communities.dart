@@ -25,10 +25,7 @@ class Communities extends StatelessWidget {
           PopupMenuButton(
             itemBuilder: (context) => [
               PopupMenuItem(
-                child: Text(
-                  "Settings",
-                  style: TextStyle(fontSize: 20),
-                ),
+                child: Text("Settings", style: TextStyle(fontSize: 20)),
               ),
 
               PopupMenuItem(child: Text("Switch account")),
@@ -43,14 +40,27 @@ class Communities extends StatelessWidget {
               "New community",
               style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             ),
-            leading: Container(
-              height: 55,
-              width: 55,
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(10),
-                color: Colors.grey,
-              ),
-              child: Icon(Icons.groups, color: Colors.white),
+            leading: Stack(
+              children: [
+                Container(
+                  height: 55,
+                  width: 55,
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(10),
+                    color: Colors.grey,
+                  ),
+                  child: Icon(Icons.groups, color: Colors.white),
+                ),
+                Positioned(
+                  right: 0,
+                  bottom: 0,
+                  child: CircleAvatar(
+                    radius: 10,
+                    backgroundColor: Colors.green,
+                    child: Icon(Icons.add, size: 14, color: Colors.white),
+                  ),
+                ),
+              ],
             ),
           ),
         ],

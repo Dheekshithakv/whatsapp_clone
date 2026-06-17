@@ -39,21 +39,33 @@ class Updates extends StatelessWidget {
         padding: const EdgeInsets.all(20),
         child: ListView(
           children: [
-            Text("Status", style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+            Text(
+              "Status",
+              style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+            ),
             SizedBox(height: 20),
             ListTile(
-              title: Text("Add status",style: TextStyle(fontWeight: FontWeight.bold),),
+              title: Text(
+                "Add status",
+                style: TextStyle(fontWeight: FontWeight.bold),
+              ),
               leading: Stack(
                 children: [
                   CircleAvatar(
-                    radius: 50,
+                    radius: 28,
                     backgroundImage: NetworkImage(
                       "https://wallpapers.com/images/hd/whatsapp-dp-pictures-wxd7k31uwul9486h.jpg",
                     ),
                   ),
                   Positioned(
-                    left: 30,top: 30,
-                    child: CircleAvatar(radius:10,backgroundColor:  Colors.green,))
+                    right: 0,
+                    bottom: 0,
+                    child: CircleAvatar(
+                      radius: 10,
+                      backgroundColor: Colors.green,
+                      child: Icon(Icons.add, size: 14, color: Colors.white),
+                    ),
+                  ),
                 ],
               ),
               subtitle: Text(
@@ -69,7 +81,10 @@ class Updates extends StatelessWidget {
               ),
             ),
             ListTile(
-              title: Text("Malavikaaa",style: TextStyle(fontWeight: FontWeight.bold),),
+              title: Text(
+                "Malavikaaa",
+                style: TextStyle(fontWeight: FontWeight.bold),
+              ),
               leading: CircleAvatar(
                 radius: 50,
                 backgroundImage: NetworkImage(
@@ -79,7 +94,10 @@ class Updates extends StatelessWidget {
               subtitle: Text("1:50 pm"),
             ),
             ListTile(
-              title: Text("Dhanusree",style: TextStyle(fontWeight: FontWeight.bold),),
+              title: Text(
+                "Dhanusree",
+                style: TextStyle(fontWeight: FontWeight.bold),
+              ),
               leading: CircleAvatar(
                 radius: 50,
                 backgroundImage: NetworkImage(
@@ -89,7 +107,10 @@ class Updates extends StatelessWidget {
               subtitle: Text("2:30 pm"),
             ),
             ListTile(
-              title: Text("Meenu",style: TextStyle(fontWeight: FontWeight.bold),),
+              title: Text(
+                "Meenu",
+                style: TextStyle(fontWeight: FontWeight.bold),
+              ),
               leading: CircleAvatar(
                 radius: 50,
                 backgroundImage: NetworkImage(
@@ -99,7 +120,10 @@ class Updates extends StatelessWidget {
               subtitle: Text("1:34 pm"),
             ),
             ListTile(
-              title: Text("Akshaya",style: TextStyle(fontWeight: FontWeight.bold),),
+              title: Text(
+                "Akshaya",
+                style: TextStyle(fontWeight: FontWeight.bold),
+              ),
               leading: CircleAvatar(
                 radius: 50,
                 backgroundImage: NetworkImage(

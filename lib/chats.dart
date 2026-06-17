@@ -74,69 +74,74 @@ class Chats extends StatelessWidget {
               hintText: "Ask Meta AI or Search",
             ),
           ),
-          SingleChildScrollView(scrollDirection: Axis.horizontal),
-          Row(
-            children: [
-              Padding(
-                padding: const EdgeInsets.all(15),
-                child: ElevatedButton(
-                  onPressed: () {},
-                  child: Text("All"),
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.grey,
+          SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
+            child: Row(
+              children: [
+                Padding(
+                  padding: const EdgeInsets.all(15),
+                  child: ElevatedButton(
+                    onPressed: () {},
+                    child: Text("All"),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: Colors.white,
+                      foregroundColor: Colors.grey,
+                    ),
                   ),
                 ),
-              ),
-              Padding(
-                padding: const EdgeInsets.all(15),
-                child: ElevatedButton(
-                  onPressed: () {},
-                  child: Text("Unread 99+"),
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.grey,
+                Padding(
+                  padding: const EdgeInsets.all(15),
+                  child: ElevatedButton(
+                    onPressed: () {},
+                    child: Text("Unread 99+"),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: Colors.white,
+                      foregroundColor: Colors.grey,
+                    ),
                   ),
                 ),
-              ),
-              Padding(
-                padding: const EdgeInsets.all(15),
-                child: ElevatedButton(
-                  onPressed: () {},
-                  child: Text("Favourites"),
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.grey,
+                Padding(
+                  padding: const EdgeInsets.all(15),
+                  child: ElevatedButton(
+                    onPressed: () {},
+                    child: Text("Favourites"),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: Colors.white,
+                      foregroundColor: Colors.grey,
+                    ),
                   ),
                 ),
-              ),
-              Padding(
-                padding: const EdgeInsets.all(15),
-                child: ElevatedButton(
-                  onPressed: () {},
-                  child: Text("Groups 45"),
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.grey,
+                Padding(
+                  padding: const EdgeInsets.all(15),
+                  child: ElevatedButton(
+                    onPressed: () {},
+                    child: Text("Groups 45"),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: Colors.white,
+                      foregroundColor: Colors.grey,
+                    ),
                   ),
                 ),
-              ),
-              Padding(
-                padding: const EdgeInsets.all(15),
-                child: ElevatedButton(
-                  onPressed: () {},
-                  child: Icon(Icons.add),
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.grey,
+                Padding(
+                  padding: const EdgeInsets.all(15),
+                  child: ElevatedButton(
+                    onPressed: () {},
+                    child: Icon(Icons.add),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: Colors.white,
+                      foregroundColor: Colors.grey,
+                    ),
                   ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
           SizedBox(height: 30),
           ListTile(
-            title: Text("Dheekshithaa",style: TextStyle(fontWeight: FontWeight.bold),),
+            title: Text(
+              "Dheekshithaa",
+              style: TextStyle(fontWeight: FontWeight.bold),
+            ),
             leading: CircleAvatar(
               radius: 50,
               backgroundImage: NetworkImage(
@@ -147,7 +152,10 @@ class Chats extends StatelessWidget {
             trailing: Text("9:45 am"),
           ),
           ListTile(
-            title: Text("Malavikaaa",style: TextStyle(fontWeight: FontWeight.bold),),
+            title: Text(
+              "Malavikaaa",
+              style: TextStyle(fontWeight: FontWeight.bold),
+            ),
             leading: CircleAvatar(
               radius: 50,
               backgroundImage: NetworkImage(
@@ -158,7 +166,10 @@ class Chats extends StatelessWidget {
             trailing: Text("11:00 am"),
           ),
           ListTile(
-            title: Text("Ashwini",style: TextStyle(fontWeight: FontWeight.bold),),
+            title: Text(
+              "Ashwini",
+              style: TextStyle(fontWeight: FontWeight.bold),
+            ),
             leading: CircleAvatar(
               radius: 50,
               backgroundImage: NetworkImage(
@@ -169,7 +180,10 @@ class Chats extends StatelessWidget {
             trailing: Text("10:42 am"),
           ),
           ListTile(
-            title: Text("Sivapriya",style: TextStyle(fontWeight: FontWeight.bold),),
+            title: Text(
+              "Sivapriya",
+              style: TextStyle(fontWeight: FontWeight.bold),
+            ),
             leading: CircleAvatar(
               radius: 50,
               backgroundImage: NetworkImage(
