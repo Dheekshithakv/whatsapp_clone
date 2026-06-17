@@ -1,3 +1,5 @@
+// ignore_for_file: sort_child_properties_last
+
 import 'package:flutter/material.dart';
 
 class Communities extends StatelessWidget {
@@ -22,10 +24,34 @@ class Communities extends StatelessWidget {
 
           PopupMenuButton(
             itemBuilder: (context) => [
-              PopupMenuItem(child: Text("Settings")),
+              PopupMenuItem(
+                child: Text(
+                  "Settings",
+                  style: TextStyle(fontSize: 20),
+                ),
+              ),
 
               PopupMenuItem(child: Text("Switch account")),
             ],
+          ),
+        ],
+      ),
+      body: ListView(
+        children: [
+          ListTile(
+            title: Text(
+              "New community",
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+            ),
+            leading: Container(
+              height: 55,
+              width: 55,
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(10),
+                color: Colors.grey,
+              ),
+              child: Icon(Icons.groups, color: Colors.white),
+            ),
           ),
         ],
       ),
